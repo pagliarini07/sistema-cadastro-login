@@ -137,3 +137,21 @@ body {
   text-decoration: none;
   font-weight: bold;
 }
+
+.usuario-logado {
+  margin-top: 20px;
+  padding: 16px;
+  background: #eff6ff;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.usuario-logado h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #1e3a8a;
+}
+
+.usuario-logado p {
+  margin: 6px 0;
+}

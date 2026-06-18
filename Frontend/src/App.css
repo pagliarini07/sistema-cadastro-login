@@ -19,7 +19,7 @@ body {
 
 .card {
   width: 100%;
-  max-width: 480px;
+  max-width: 500px;
   background: #ffffff;
   padding: 32px;
   border-radius: 16px;
@@ -31,6 +31,8 @@ body {
   margin-top: 0;
   margin-bottom: 16px;
   color: #111827;
+  font-size: 32px;
+  line-height: 1.2;
 }
 
 .card p {
@@ -53,10 +55,79 @@ body {
   padding: 12px 18px;
   border-radius: 8px;
   font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.botao:hover {
+  background: #1d4ed8;
 }
 
 .botao-secundario {
   background: #374151;
+}
+
+.botao-secundario:hover {
+  background: #1f2937;
+}
+
+.botao-formulario {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+  margin-top: 24px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-weight: bold;
+  color: #111827;
+}
+
+.campo input {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.campo input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.campo span {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.mensagem {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.sucesso {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.erro {
+  background: #fee2e2;
+  color: #991b1b;
 }
 
 .link {

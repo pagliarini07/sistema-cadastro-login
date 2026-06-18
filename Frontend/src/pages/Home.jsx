@@ -2,11 +2,14 @@ import { Link } from "react-router-dom"
 
 function Home() {
   return (
-    <div className="card">
+    <div className="card card-home">
+      <span className="selo-copa">Edição Especial • Copa 2026</span>
+
       <h1>Sistema de Cadastro e Login</h1>
 
       <p>
-        Aplicação desenvolvida com React no frontend e Node.js, Express e SQLite no backend.
+        Entre no clima da Copa do Mundo de 2026. Cadastre-se e faça login em uma
+        interface temática inspirada no maior evento do futebol mundial.
       </p>
 
       <div className="botoes">

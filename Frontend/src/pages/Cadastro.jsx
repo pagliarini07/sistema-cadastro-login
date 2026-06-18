@@ -40,7 +40,11 @@ function Cadastro() {
 
   return (
     <div className="card">
-      <h1>Cadastro de Usuário</h1>
+      <span className="selo-copa">Cadastro • Copa 2026</span>
+      <h1>Crie sua conta</h1>
+      <p className="descricao-pagina">
+        Preencha seus dados para entrar no sistema em clima de Mundial.
+      </p>
 
       <form onSubmit={handleSubmit(cadastrarUsuario)} className="formulario">
         <div className="campo">

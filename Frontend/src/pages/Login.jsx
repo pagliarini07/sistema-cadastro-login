@@ -38,7 +38,11 @@ function Login() {
 
   return (
     <div className="card">
-      <h1>Login</h1>
+      <span className="selo-copa">Login • Copa 2026</span>
+      <h1>Acesse sua conta</h1>
+      <p className="descricao-pagina">
+        Faça login para entrar no sistema com um visual especial inspirado no Mundial.
+      </p>
 
       <form onSubmit={handleSubmit(fazerLogin)} className="formulario">
         <div className="campo">

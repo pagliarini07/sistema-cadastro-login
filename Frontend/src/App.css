@@ -5,8 +5,11 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background: #f3f4f6;
-  color: #1f2937;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.15), transparent 30%),
+    linear-gradient(135deg, #0b5d1e 0%, #0f7a2d 45%, #0b5d1e 100%);
+  min-height: 100vh;
 }
 
 .container {
@@ -14,62 +17,91 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 24px;
+  padding: 32px 20px;
 }
 
 .card {
   width: 100%;
-  max-width: 500px;
-  background: #ffffff;
-  padding: 32px;
-  border-radius: 16px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  max-width: 540px;
+  padding: 36px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
   text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 8px;
+  width: 100%;
+  background: linear-gradient(90deg, #1d4ed8 0%, #ffffff 50%, #dc2626 100%);
 }
 
 .card h1 {
-  margin-top: 0;
-  margin-bottom: 16px;
-  color: #111827;
-  font-size: 32px;
-  line-height: 1.2;
+  margin: 10px 0 16px;
+  font-size: 34px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #ffffff;
 }
 
 .card p {
   line-height: 1.6;
-  color: #4b5563;
+  color: #e5e7eb;
+  font-size: 16px;
+}
+
+.descricao-pagina {
+  margin-bottom: 8px;
+}
+
+.selo-copa {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 215, 0, 0.18);
+  color: #fef08a;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1px solid rgba(255, 215, 0, 0.35);
 }
 
 .botoes {
   display: flex;
-  gap: 12px;
+  gap: 14px;
   justify-content: center;
-  margin-top: 24px;
+  margin-top: 28px;
   flex-wrap: wrap;
 }
 
 .botao {
-  background: #2563eb;
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
   color: white;
   text-decoration: none;
-  padding: 12px 18px;
-  border-radius: 8px;
-  font-weight: bold;
+  padding: 13px 20px;
+  border-radius: 10px;
+  font-weight: 700;
   border: none;
   cursor: pointer;
   font-size: 16px;
+  transition: 0.2s;
 }
 
 .botao:hover {
-  background: #1d4ed8;
+  transform: translateY(-1px);
+  filter: brightness(1.05);
 }
 
 .botao-secundario {
-  background: #374151;
-}
-
-.botao-secundario:hover {
-  background: #1f2937;
+  background: linear-gradient(135deg, #b91c1c, #dc2626);
 }
 
 .botao-formulario {
@@ -82,76 +114,108 @@ body {
   flex-direction: column;
   gap: 16px;
   text-align: left;
-  margin-top: 24px;
+  margin-top: 26px;
 }
 
 .campo {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
 }
 
 .campo label {
-  font-weight: bold;
-  color: #111827;
+  font-weight: 700;
+  color: #ffffff;
 }
 
 .campo input {
-  padding: 12px;
-  border: 1px solid #d1d5db;
-  border-radius: 8px;
+  padding: 13px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
   font-size: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #111827;
+  transition: 0.2s;
 }
 
 .campo input:focus {
   outline: none;
-  border-color: #2563eb;
+  border-color: #facc15;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.25);
 }
 
 .campo span {
-  color: #dc2626;
+  color: #fecaca;
   font-size: 14px;
+  font-weight: 600;
 }
 
 .mensagem {
-  margin-top: 20px;
-  padding: 12px;
-  border-radius: 8px;
-  font-weight: bold;
+  margin-top: 22px;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: 700;
 }
 
 .sucesso {
-  background: #dcfce7;
+  background: rgba(220, 252, 231, 0.95);
   color: #166534;
+  border: 1px solid #86efac;
 }
 
 .erro {
-  background: #fee2e2;
+  background: rgba(254, 226, 226, 0.95);
   color: #991b1b;
+  border: 1px solid #fca5a5;
 }
 
 .link {
   display: inline-block;
-  margin-top: 20px;
-  color: #2563eb;
+  margin-top: 22px;
+  color: #fde68a;
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 700;
+}
+
+.link:hover {
+  text-decoration: underline;
 }
 
 .usuario-logado {
-  margin-top: 20px;
-  padding: 16px;
-  background: #eff6ff;
-  border-radius: 8px;
+  margin-top: 22px;
+  padding: 18px;
+  background: rgba(239, 246, 255, 0.95);
+  border-radius: 12px;
   text-align: left;
+  border: 1px solid #bfdbfe;
 }
 
 .usuario-logado h2 {
   margin-top: 0;
+  margin-bottom: 10px;
   font-size: 20px;
   color: #1e3a8a;
 }
 
 .usuario-logado p {
   margin: 6px 0;
+  color: #1e293b;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 28px 22px;
+  }
+
+  .card h1 {
+    font-size: 28px;
+  }
+
+  .botoes {
+    flex-direction: column;
+  }
+
+  .botao {
+    width: 100%;
+  }
 }
